@@ -1,0 +1,7 @@
+* @smg-real-estate/devx
+
+# The .github folder is unowned so Renovate and other automation can update
+# workflow and config files without requiring DevX review.
+# CODEOWNERS itself is re-owned below (last matching rule wins).
+.github/
+.github/CODEOWNERS @smg-real-estate/devx
